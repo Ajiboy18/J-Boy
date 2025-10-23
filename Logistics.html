@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Logistics.css">
+  <title>Document</title>
+</head>
+<body>
+  
+<body data-theme="light">
+    <!-- Navbar -->
+    <nav>
+        <div class="container">
+            <div class="navbar">
+                <a href="#" class="logo"><i class="fas fa-shipping-fast"></i> ASHBOND LOGISTICS</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#tracking">Tracking</a></li>
+                    <li><a href="/Portfolio.html">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">
+                            <i class="fas fa-moon">🌙</i>
+                        </button>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Global Logistics Solutions</h1>
+            <p>We deliver your goods safely and on time, anywhere in the world. Trust our expertise for all your shipping needs.</p>
+            <div class="hero-btns">
+                <a href="#tracking" class="btn">Track Your Shipment ✈</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us 📞</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tracking Section -->
+    <section id="tracking">
+        <div class="container">
+            <div class="tracking">
+                <h2 class="section-title">Track Your Shipment</h2>
+                <form class="tracking-form" id="tracking-form">
+                    <input type="text" class="tracking-input" id="tracking-number" placeholder="Enter your tracking number" required>
+                    <button type="submit" class="btn">Track</button>
+                </form>
+                <div class="tracking-result" id="tracking-result">
+                    <h3>Shipment Status: <span id="status-text">In Transit</span></h3>
+                    <p>Tracking Number: <strong id="display-tracking-number">TRK123456789</strong></p>
+                    <p>Estimated Delivery: <strong id="delivery-date">October 28, 2023</strong></p>
+                    
+                    <div class="tracking-steps">
+                        <div class="tracking-step step completed">
+                            <div class="step-icon">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <div class="step-label">Order Received</div>
+                        </div>
+                        <div class="tracking-step step completed">
+                            <div class="step-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <div class="step-label">Package Processed</div>
+                        </div>
+                        <div class="tracking-step step active">
+                            <div class="step-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <div class="step-label">In Transit</div>
+                        </div>
+                        <div class="tracking-step step">
+                            <div class="step-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <div class="step-label">Out for Delivery</div>
+                        </div>
+                        <div class="tracking-step step">
+                            <div class="step-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="step-label">Delivered</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tracking-details">
+                        <h4>Shipment Details</h4>
+                        <p><strong>Origin:</strong> Shanghai, China</p>
+                        <p><strong>Destination:</strong> Los Angeles, USA</p>
+                        <p><strong>Weight:</strong> 15.5 kg</p>
+                        <p><strong>Dimensions:</strong> 40 × 30 × 25 cm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Air Freight</h3>
+                    <p>Fast and reliable air shipping solutions for time-sensitive deliveries across the globe.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Ocean Freight</h3>
+                    <p>Cost-effective sea shipping for large volumes of goods with comprehensive tracking.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Land Transport</h3>
+                    <p>Efficient road and rail solutions for domestic and cross-border shipments.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Warehousing</h3>
+                    <p>Secure storage solutions with inventory management and distribution services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Packaging</h3>
+                    <p>Professional packaging services to ensure your items arrive safely and intact.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Supply Chain</h3>
+                    <p>End-to-end supply chain management solutions tailored to your business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="Company.jpg" alt="Logistics Warehouse">
+                </div>
+                <div class="about-text">
+                    <h3>Your Trusted Logistics Partner</h3>
+                    <p>Founded in 2025, ASHBOND LOGISTICS has grown to become a global leader in supply chain management and logistics solutions. With over 15 years of experience, we've built a reputation for reliability, efficiency, and innovation.</p>
+                    <p>Our team of logistics experts works tirelessly to ensure your shipments reach their destination safely and on time, no matter where in the world they're headed.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number" id="stat-1">0</span>
+                            <span class="stat-label">Countries Served</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="stat-2">0</span>
+                            <span class="stat-label">Successful Deliveries</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" id="stat-3">0</span>
+                            <span class="stat-label">Satisfied Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have questions about our services? Need a custom quote? Our team is here to help.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Our Headquarters</h4>
+                            <p>1, Ashbond Suite<br>Texas, UN 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 8108703657</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hajibobo123@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo"><i class="fas fa-shipping-fast"></i> ASHBOND LOGISTICS</a>
+                    <p>Your trusted partner for global logistics and supply chain solutions. We deliver excellence worldwide.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#tracking">Tracking</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Air Freight</a></li>
+                        <li><a href="#">Ocean Freight</a></li>
+                        <li><a href="#">Land Transport</a></li>
+                        <li><a href="#">Warehousing</a></li>
+                        <li><a href="#">Supply Chain</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 1, Ashbond Suite, <br>Texas UN 10001</li>
+                        <li><i class="fas fa-phone"></i> +234 8108703657</li>
+                        <li><i class="fas fa-envelope"></i> hajibobo123@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 ASHBOND LOGISTICS. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+          <!-- JavaScript -->
+
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                // Don't close menu when clicking theme toggle
+                    if (!link.querySelector('.theme-toggle')) {
+                        navLinks.classList.remove('active');
+                    }
+                });
+            });
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Theme Toggle Functionality
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            // Check for saved theme preference or default to light
+            const currentTheme = localStorage.getItem('theme') || 'light';
+            document.body.setAttribute('data-theme', currentTheme);
+            
+            // Update icon based on current theme
+            if (currentTheme === 'dark') {
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            }
+            
+            // Toggle theme function
+            themeToggle.addEventListener('click', () => {
+                const currentTheme = document.body.getAttribute('data-theme');
+                const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+                
+                // Apply new theme
+                document.body.setAttribute('data-theme', newTheme);
+                localStorage.setItem('theme', newTheme);
+                
+                // Update icon
+                if (newTheme === 'dark') {
+                    themeIcon.classList.remove('fa-moon');
+                    themeIcon.classList.add('fa-sun');
+                } else {
+                    themeIcon.classList.remove('fa-sun');
+                    themeIcon.classList.add('fa-moon');
+                }
+                
+                // Add animation to the toggle button
+                themeToggle.style.transform = 'scale(1.2)';
+                setTimeout(() => {
+                    themeToggle.style.transform = 'scale(1)';
+                }, 200);
+            });
+
+            // Tracking form submission
+            const trackingForm = document.getElementById('tracking-form');
+            const trackingResult = document.getElementById('tracking-result');
+            const trackingNumberInput = document.getElementById('tracking-number');
+            const displayTrackingNumber = document.getElementById('display-tracking-number');
+
+            trackingForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                if(trackingNumberInput.value.trim() === '') {
+                    alert('Please enter a tracking number');
+                    return;
+                }
+                
+                // Show tracking result with animation
+                displayTrackingNumber.textContent = trackingNumberInput.value;
+                trackingResult.style.display = 'block';
+                
+                // Scroll to tracking result
+                trackingResult.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // Animate tracking steps
+                animateTrackingSteps();
+            });
+
+            // Animate tracking steps
+            function animateTrackingSteps() {
+                const steps = document.querySelectorAll('.tracking-step');
+                let delay = 0;
+                
+                steps.forEach((step, index) => {
+                    setTimeout(() => {
+                        step.style.opacity = '0';
+                        step.style.transform = 'translateY(20px)';
+                        step.style.transition = 'all 0.5s ease';
+                        
+                        setTimeout(() => {
+                            step.style.opacity = '1';
+                            step.style.transform = 'translateY(0)';
+                            
+                            // Add pulse animation to active step
+                            if(step.classList.contains('active')) {
+                                step.style.animation = 'pulse 1s ease 2';
+                            }
+                        }, 100);
+                    }, delay);
+                    
+                    delay += 300;
+                });
+            }
+
+            // Animate statistics
+            function animateStats() {
+                const stat1 = document.getElementById('stat-1');
+                const stat2 = document.getElementById('stat-2');
+                const stat3 = document.getElementById('stat-3');
+                
+                animateValue(stat1, 0, 150, 2000);
+                animateValue(stat2, 0, 25000, 2500);
+                animateValue(stat3, 0, 5000, 3000);
+            }
+            
+            function animateValue(element, start, end, duration) {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    const value = Math.floor(progress * (end - start) + start);
+                    element.textContent = value.toLocaleString();
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    }
+                };
+                window.requestAnimationFrame(step);
+            }
+
+            // Initialize stats animation when about section is in view
+            const aboutSection = document.getElementById('about');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        animateStats();
+                        observer.unobserve(aboutSection);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            observer.observe(aboutSection);
+
+            // Contact form submission
+            const contactForm = document.getElementById('contact-form');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            });
+        });
+    </script>
+
+</body>
+</html>
